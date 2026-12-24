@@ -10,4 +10,3 @@
 ## 📊 GitHub Stats:
 ![](https://github-stats-extended.vercel.app/api?username=Jonnite&theme=github_dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
 ![](https://streak-stats.demolab.com/?user=Jonnite&theme=github_dark_blue&hide_border=false)<br/>
-![](https://github-stats-extended.vercel.app/api/top-langs/?username=Jonnite&theme=github_dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
